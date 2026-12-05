@@ -10,7 +10,7 @@ export default function DashboardLayout({ children
 
             <div className="flex">
 
-              <Sidebar></Sidebar>
+                <Sidebar />
                 <div className="p-2 w-full text-slate-900">
                     {children}
                 </div>
